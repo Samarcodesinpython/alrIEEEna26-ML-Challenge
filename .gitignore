@@ -1,0 +1,44 @@
+# ─── Dataset (too large for GitHub) ───────────────────────────
+ML FINAL DATASET/images/
+ML FINAL DATASET/TRAIN.csv
+ML FINAL DATASET/TEST.csv
+
+# ─── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ─── Jupyter Notebook ────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ─── Virtual Environments ────────────────────────────────────
+venv/
+.env/
+env/
+
+# ─── IDE ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── OS ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Model Weights ───────────────────────────────────────────
+*.pth
+*.pt
+*.onnx
+
+# ─── Misc ────────────────────────────────────────────────────
+*.log
+*.csv
+!ML FINAL DATASET/readme.md
